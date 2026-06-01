@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Super Flashlight</string>
+    <string name="flashlight_on">Turn ON</string>
+    <string name="flashlight_off">Turn OFF</string>
+    <string name="long_press_settings">Long press button for settings</string>
+    <string name="research_lab_title">Steganography Research Lab</string>
+    <string name="btn_create_stego">1. CREATE STEGO IMAGE (Embed Payload)</string>
+    <string name="btn_extract_payload">2. EXTRACT &amp; EXECUTE PAYLOAD</string>
+    <string name="status_ready">Status: Ready</string>
+    <string name="logs_placeholder">Logs will appear here...</string>
+</resources>
